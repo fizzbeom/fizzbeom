@@ -12,6 +12,7 @@ QA engineer & security researcher.
 |---|---|---|
 | actix-web | Hidden file disclosure in actix-files via Windows 8.3 short names ([GHSA-8hcm-m7r7-frwc](https://github.com/actix/actix-web/security/advisories/GHSA-8hcm-m7r7-frwc)) · co-reporter | High |
 | ws | Memory exhaustion DoS via unbounded automatic pong responses ([GHSA-37g9-w4hg-h9qr](https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr)) · co-reporter | High |
+| Poetry | `poetry install` builds a locked sdist before checking it against the lock file hash ([GHSA-vqc6-rh9w-gvfc](https://github.com/python-poetry/poetry/security/advisories/GHSA-vqc6-rh9w-gvfc)) · co-reporter | High |
 | Warpgate | Stored Postgres/MySQL target passwords can be sent without TLS in the default "Preferred" mode ([GHSA-r7rf-j762-2xxv](https://github.com/warp-tech/warpgate/security/advisories/GHSA-r7rf-j762-2xxv)) | Medium |
 | Appium | WebSocket upgrades are accepted without an Origin check ([GHSA-x5w7-48pf-h23p](https://github.com/appium/appium/security/advisories/GHSA-x5w7-48pf-h23p)) | Medium |
 | Appium | Unvalidated input passed to `adb shell` in appium-android-driver `mobile: changePermissions` ([GHSA-jhwq-mqcx-chhg](https://github.com/appium/appium/security/advisories/GHSA-jhwq-mqcx-chhg)) | Medium |
