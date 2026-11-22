@@ -1,4 +1,4 @@
-### Hi, I'm fizzbeom 👋
+### Hi, I'm fizzbeom
 
 QA engineer & security researcher.
 
