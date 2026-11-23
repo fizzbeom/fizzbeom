@@ -11,6 +11,7 @@ QA engineer & security researcher.
 | Project | Issue | Severity |
 |---|---|---|
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
+| Panel | Unauthenticated `/components/` request imports any installed Python module in the server process; one request stops `panel serve`, even with auth enabled ([GHSA-wfhv-r23p-8x9w](https://github.com/holoviz/panel/security/advisories/GHSA-wfhv-r23p-8x9w)) | High |
 | actix-web | Hidden file disclosure in actix-files via Windows 8.3 short names ([GHSA-8hcm-m7r7-frwc](https://github.com/actix/actix-web/security/advisories/GHSA-8hcm-m7r7-frwc)) · co-reporter | High |
 | ws | Memory exhaustion DoS via unbounded automatic pong responses ([GHSA-37g9-w4hg-h9qr](https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr)) · co-reporter | High |
 | Poetry | `poetry install` builds a locked sdist before checking it against the lock file hash ([GHSA-vqc6-rh9w-gvfc](https://github.com/python-poetry/poetry/security/advisories/GHSA-vqc6-rh9w-gvfc)) · co-reporter | High |
