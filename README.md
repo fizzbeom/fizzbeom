@@ -10,6 +10,9 @@ QA engineer & security researcher.
 
 | Project | Issue | Severity |
 |---|---|---|
+| LXD | Restricted project users can read and write host block devices through a device node in an image's `templates/` directory ([GHSA-8gf7-9vvc-x36m](https://github.com/canonical/lxd/security/advisories/GHSA-8gf7-9vvc-x36m), [CVE-2026-136972](https://www.cve.org/CVERecord?id=CVE-2026-136972)) | Critical |
+| LXD | Restricted project users can read and write host devices through the file transfer API ([GHSA-xhf6-9xgm-cjrc](https://github.com/canonical/lxd/security/advisories/GHSA-xhf6-9xgm-cjrc), [CVE-2026-136978](https://www.cve.org/CVERecord?id=CVE-2026-136978)) | Critical |
+| LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
 | Kroki | D2 diagrams bypass SECURE mode: `icon` reads arbitrary local files and internal URLs into the SVG response ([GHSA-w5wj-qr95-xm33](https://github.com/yuzutech/kroki/security/advisories/GHSA-w5wj-qr95-xm33)) · co-reporter | High |
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
 | Panel | Unauthenticated `/components/` request imports any installed Python module in the server process; one request stops `panel serve`, even with auth enabled ([GHSA-wfhv-r23p-8x9w](https://github.com/holoviz/panel/security/advisories/GHSA-wfhv-r23p-8x9w)) | High |
