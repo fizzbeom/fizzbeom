@@ -15,7 +15,7 @@ QA engineer & security researcher.
 |---|---|---|
 | LXD | Restricted project users can read and write host block devices through a device node in an image's `templates/` directory ([GHSA-8gf7-9vvc-x36m](https://github.com/canonical/lxd/security/advisories/GHSA-8gf7-9vvc-x36m), [CVE-2026-136972](https://www.cve.org/CVERecord?id=CVE-2026-136972)) | Critical |
 | LXD | Restricted project users can read and write host devices through the file transfer API ([GHSA-xhf6-9xgm-cjrc](https://github.com/canonical/lxd/security/advisories/GHSA-xhf6-9xgm-cjrc), [CVE-2026-136978](https://www.cve.org/CVERecord?id=CVE-2026-136978)) | Critical |
-| LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
+| LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p), [CVE-2026-136974](https://www.cve.org/CVERecord?id=CVE-2026-136974)) | Critical |
 | Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v)) | Critical |
 
 </details>
@@ -30,13 +30,13 @@ QA engineer & security researcher.
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
 | Panel | Unauthenticated `/components/` request imports any installed Python module in the server process; one request stops `panel serve`, even with auth enabled ([GHSA-wfhv-r23p-8x9w](https://github.com/holoviz/panel/security/advisories/GHSA-wfhv-r23p-8x9w)) | High |
 | actix-web | Hidden file disclosure in actix-files via Windows 8.3 short names ([GHSA-8hcm-m7r7-frwc](https://github.com/actix/actix-web/security/advisories/GHSA-8hcm-m7r7-frwc), [CVE-2026-134347](https://www.cve.org/CVERecord?id=CVE-2026-134347)) · co-reporter | High |
-| ws | Memory exhaustion DoS via unbounded automatic pong responses ([GHSA-37g9-w4hg-h9qr](https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr)) · co-reporter | High |
+| ws | Memory exhaustion DoS via unbounded automatic pong responses ([GHSA-37g9-w4hg-h9qr](https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr), [CVE-2026-140009](https://www.cve.org/CVERecord?id=CVE-2026-140009)) · co-reporter | High |
 | Poetry | `poetry install` builds a locked sdist before checking it against the lock file hash ([GHSA-vqc6-rh9w-gvfc](https://github.com/python-poetry/poetry/security/advisories/GHSA-vqc6-rh9w-gvfc)) · co-reporter | High |
 
 </details>
 
 <details>
-<summary><b>Medium / Low</b> (6)</summary>
+<summary><b>Medium / Low</b> (7)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -44,6 +44,7 @@ QA engineer & security researcher.
 | Appium | WebSocket upgrades are accepted without an Origin check ([GHSA-x5w7-48pf-h23p](https://github.com/appium/appium/security/advisories/GHSA-x5w7-48pf-h23p)) | Medium |
 | Appium | Unvalidated input passed to `adb shell` in appium-android-driver `mobile: changePermissions` ([GHSA-jhwq-mqcx-chhg](https://github.com/appium/appium/security/advisories/GHSA-jhwq-mqcx-chhg)) | Medium |
 | Hono | `validator()` skips validation for requests whose `Content-Type` parameters are formatted differently ([GHSA-92p4-j3wq-jmqx](https://github.com/honojs/hono/security/advisories/GHSA-92p4-j3wq-jmqx), [CVE-2026-137485](https://www.cve.org/CVERecord?id=CVE-2026-137485)) · co-reporter | Medium |
+| mysql2 | Rogue/MITM MySQL server recovers client plaintext password via unvalidated RSA public-key retrieval ([GHSA-cc6q-ch5m-cffx](https://github.com/sidorares/node-mysql2/security/advisories/GHSA-cc6q-ch5m-cffx)) · co-reporter | Medium |
 | excelize | MUNIT allocates an n×n matrix sized by an untrusted number argument: memory exhaustion and panic from a ~6 KB workbook ([GHSA-3gf9-fm9h-4f37](https://github.com/qax-os/excelize/security/advisories/GHSA-3gf9-fm9h-4f37)) | Medium |
 | MikroORM | Non-string `orderBy` direction can sort by columns the application did not allow ([GHSA-v583-45x2-v9wc](https://github.com/mikro-orm/mikro-orm/security/advisories/GHSA-v583-45x2-v9wc)) | Low |
 
