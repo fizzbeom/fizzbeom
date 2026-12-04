@@ -21,7 +21,7 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>High</b> (7)</summary>
+<summary><b>High</b> (8)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -29,6 +29,7 @@ QA engineer & security researcher.
 | Kroki | D2 diagrams bypass SECURE mode: `icon` reads arbitrary local files and internal URLs into the SVG response ([GHSA-w5wj-qr95-xm33](https://github.com/yuzutech/kroki/security/advisories/GHSA-w5wj-qr95-xm33)) · co-reporter | High |
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
 | Panel | Unauthenticated `/components/` request imports any installed Python module in the server process; one request stops `panel serve`, even with auth enabled ([GHSA-wfhv-r23p-8x9w](https://github.com/holoviz/panel/security/advisories/GHSA-wfhv-r23p-8x9w)) | High |
+| OpenPencil | HTML import allows same-origin script execution through an unsandboxed iframe ([GHSA-x4rx-8c38-9hw8](https://github.com/open-pencil/open-pencil/security/advisories/GHSA-x4rx-8c38-9hw8)) · co-finder | High |
 | actix-web | Hidden file disclosure in actix-files via Windows 8.3 short names ([GHSA-8hcm-m7r7-frwc](https://github.com/actix/actix-web/security/advisories/GHSA-8hcm-m7r7-frwc), [CVE-2026-134347](https://www.cve.org/CVERecord?id=CVE-2026-134347)) · co-reporter | High |
 | ws | Memory exhaustion DoS via unbounded automatic pong responses ([GHSA-37g9-w4hg-h9qr](https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr), [CVE-2026-140009](https://www.cve.org/CVERecord?id=CVE-2026-140009)) · co-reporter | High |
 | Poetry | `poetry install` builds a locked sdist before checking it against the lock file hash ([GHSA-vqc6-rh9w-gvfc](https://github.com/python-poetry/poetry/security/advisories/GHSA-vqc6-rh9w-gvfc)) · co-reporter | High |
@@ -36,7 +37,7 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>Medium / Low</b> (7)</summary>
+<summary><b>Medium / Low</b> (8)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -45,6 +46,7 @@ QA engineer & security researcher.
 | Appium | Unvalidated input passed to `adb shell` in appium-android-driver `mobile: changePermissions` ([GHSA-jhwq-mqcx-chhg](https://github.com/appium/appium/security/advisories/GHSA-jhwq-mqcx-chhg)) | Medium |
 | Hono | `validator()` skips validation for requests whose `Content-Type` parameters are formatted differently ([GHSA-92p4-j3wq-jmqx](https://github.com/honojs/hono/security/advisories/GHSA-92p4-j3wq-jmqx), [CVE-2026-137485](https://www.cve.org/CVERecord?id=CVE-2026-137485)) · co-reporter | Medium |
 | mysql2 | Rogue/MITM MySQL server recovers client plaintext password via unvalidated RSA public-key retrieval ([GHSA-cc6q-ch5m-cffx](https://github.com/sidorares/node-mysql2/security/advisories/GHSA-cc6q-ch5m-cffx)) · co-reporter | Medium |
+| Panel | `authorize_callback` is not enforced on `autoload.js` or the app websocket; a denied user can open a session of the app and read its document ([GHSA-9cgh-cwhr-4rhg](https://github.com/holoviz/panel/security/advisories/GHSA-9cgh-cwhr-4rhg)) · co-reporter | Medium |
 | excelize | MUNIT allocates an n×n matrix sized by an untrusted number argument: memory exhaustion and panic from a ~6 KB workbook ([GHSA-3gf9-fm9h-4f37](https://github.com/qax-os/excelize/security/advisories/GHSA-3gf9-fm9h-4f37)) | Medium |
 | MikroORM | Non-string `orderBy` direction can sort by columns the application did not allow ([GHSA-v583-45x2-v9wc](https://github.com/mikro-orm/mikro-orm/security/advisories/GHSA-v583-45x2-v9wc)) | Low |
 
