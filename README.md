@@ -15,7 +15,7 @@ QA engineer & security researcher.
 |---|---|---|
 | LXD | Restricted project users can read and write host block devices through a device node in an image's `templates/` directory ([GHSA-8gf7-9vvc-x36m](https://github.com/canonical/lxd/security/advisories/GHSA-8gf7-9vvc-x36m), [CVE-2026-136972](https://www.cve.org/CVERecord?id=CVE-2026-136972)) | Critical |
 | LXD | Restricted project users can read and write host devices through the file transfer API ([GHSA-xhf6-9xgm-cjrc](https://github.com/canonical/lxd/security/advisories/GHSA-xhf6-9xgm-cjrc), [CVE-2026-136978](https://www.cve.org/CVERecord?id=CVE-2026-136978)) | Critical |
-| LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
+| LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p), [CVE-2026-136974](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
 | Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v)) | Critical |
 
 </details>
