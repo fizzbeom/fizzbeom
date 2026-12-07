@@ -21,10 +21,11 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>High</b> (8)</summary>
+<summary><b>High</b> (9)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
+| Jupytext | Jupytext contents manager takes trusted=true from a paired text file, so an untrusted notebook runs code when it is opened ([GHSA-fmxp-c3h7-rvr5](https://github.com/jupytext/jupytext/security/advisories/GHSA-fmxp-c3h7-rvr5)) | High |
 | Incus | Restricted project users can write into other projects' instances and delete host files through a symlink in a btrfs optimized backup ([GHSA-6g98-m9m8-cggj](https://github.com/lxc/incus/security/advisories/GHSA-6g98-m9m8-cggj)) | High |
 | Kroki | D2 diagrams bypass SECURE mode: `icon` reads arbitrary local files and internal URLs into the SVG response ([GHSA-w5wj-qr95-xm33](https://github.com/yuzutech/kroki/security/advisories/GHSA-w5wj-qr95-xm33)) · co-reporter | High |
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
