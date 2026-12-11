@@ -21,12 +21,13 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>High</b> (10)</summary>
+<summary><b>High</b> (11)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
 | Jupytext | Jupytext contents manager takes trusted=true from a paired text file, so an untrusted notebook runs code when it is opened ([GHSA-fmxp-c3h7-rvr5](https://github.com/jupytext/jupytext/security/advisories/GHSA-fmxp-c3h7-rvr5)) | High |
 | Incus | Restricted project users can write into other projects' instances and delete host files through a symlink in a btrfs optimized backup ([GHSA-6g98-m9m8-cggj](https://github.com/lxc/incus/security/advisories/GHSA-6g98-m9m8-cggj)) | High |
+| Red-DiscordBot | Path Traversal in Audio cog's commands operating on local tracks that can also lead to Denial of Service (DoS) ([GHSA-4c56-8939-6w48](https://github.com/Cog-Creators/Red-DiscordBot/security/advisories/GHSA-4c56-8939-6w48)) | High |
 | Kroki | D2 diagrams bypass SECURE mode: `icon` reads arbitrary local files and internal URLs into the SVG response ([GHSA-w5wj-qr95-xm33](https://github.com/yuzutech/kroki/security/advisories/GHSA-w5wj-qr95-xm33)) · co-reporter | High |
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
 | Panel | Unauthenticated `/components/` request imports any installed Python module in the server process; one request stops `panel serve`, even with auth enabled ([GHSA-wfhv-r23p-8x9w](https://github.com/holoviz/panel/security/advisories/GHSA-wfhv-r23p-8x9w)) | High |
@@ -39,13 +40,14 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>Medium / Low</b> (9)</summary>
+<summary><b>Medium / Low</b> (10)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
 | Warpgate | Stored Postgres/MySQL target passwords can be sent without TLS in the default "Preferred" mode ([GHSA-r7rf-j762-2xxv](https://github.com/warp-tech/warpgate/security/advisories/GHSA-r7rf-j762-2xxv)) | Medium |
 | Appium | WebSocket upgrades are accepted without an Origin check ([GHSA-x5w7-48pf-h23p](https://github.com/appium/appium/security/advisories/GHSA-x5w7-48pf-h23p)) | Medium |
 | Appium | Unvalidated input passed to `adb shell` in appium-android-driver `mobile: changePermissions` ([GHSA-jhwq-mqcx-chhg](https://github.com/appium/appium/security/advisories/GHSA-jhwq-mqcx-chhg)) | Medium |
+| Red-DiscordBot | Incorrect Authorization in Mutes cog's `timeout` command ([GHSA-m7x2-q932-3ww8](https://github.com/Cog-Creators/Red-DiscordBot/security/advisories/GHSA-m7x2-q932-3ww8)) | Medium |
 | Hono | `validator()` skips validation for requests whose `Content-Type` parameters are formatted differently ([GHSA-92p4-j3wq-jmqx](https://github.com/honojs/hono/security/advisories/GHSA-92p4-j3wq-jmqx), [CVE-2026-137485](https://www.cve.org/CVERecord?id=CVE-2026-137485)) · co-reporter | Medium |
 | mysql2 | Rogue/MITM MySQL server recovers client plaintext password via unvalidated RSA public-key retrieval ([GHSA-cc6q-ch5m-cffx](https://github.com/sidorares/node-mysql2/security/advisories/GHSA-cc6q-ch5m-cffx)) · co-reporter | Medium |
 | Panel | `authorize_callback` is not enforced on `autoload.js` or the app websocket; a denied user can open a session of the app and read its document ([GHSA-9cgh-cwhr-4rhg](https://github.com/holoviz/panel/security/advisories/GHSA-9cgh-cwhr-4rhg)) · co-reporter | Medium |
