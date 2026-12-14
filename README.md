@@ -21,7 +21,7 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>High</b> (11)</summary>
+<summary><b>High</b> (13)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -36,6 +36,8 @@ QA engineer & security researcher.
 | ws | Memory exhaustion DoS via unbounded automatic pong responses ([GHSA-37g9-w4hg-h9qr](https://github.com/websockets/ws/security/advisories/GHSA-37g9-w4hg-h9qr), [CVE-2026-140009](https://www.cve.org/CVERecord?id=CVE-2026-140009)) · co-reporter | High |
 | Poetry | `poetry install` builds a locked sdist before checking it against the lock file hash ([GHSA-vqc6-rh9w-gvfc](https://github.com/python-poetry/poetry/security/advisories/GHSA-vqc6-rh9w-gvfc)) · co-reporter | High |
 | Portainer | Unversioned `/browse` alias falls through the Docker proxy with no authorization: any Standard User gets arbitrary root read and write on the Docker host via the agent's host-filesystem browser ([GHSA-26fw-3r96-m725](https://github.com/portainer/portainer/security/advisories/GHSA-26fw-3r96-m725)) · co-reporter | High |
+| TrinityCore | `LoginRESTService::HandlePostLogin` authentication bypass (SRP state not bound to the account) ([GHSA-3grr-v7qq-pccp](https://github.com/TrinityCore/TrinityCore/security/advisories/GHSA-3grr-v7qq-pccp)) | High |
+| TrinityCore | `WorldSocket::HandleEnterEncryptedModeAck` pre-auth denial of service ([GHSA-f8g5-5c36-69ww](https://github.com/TrinityCore/TrinityCore/security/advisories/GHSA-f8g5-5c36-69ww)) | High |
 
 </details>
 
