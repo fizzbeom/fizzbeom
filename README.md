@@ -47,7 +47,7 @@ QA engineer & security researcher.
 | KoboldCpp | A .kcpps config file can run commands through `mcpfile`, although `onready` is blocked in config files ([GHSA-mrqx-68r5-45ww](https://github.com/LostRuins/koboldcpp/security/advisories/GHSA-mrqx-68r5-45ww)) | High |
 | Feathers | Incomplete fix for GHSA-6qm5-r3g8-qgqh: a `constructor` key in a sub-query skips the operator allow-list ([GHSA-9f3h-wwvq-jvg4](https://github.com/feathersjs/feathers/security/advisories/GHSA-9f3h-wwvq-jvg4)) | High |
 | ATLauncher | Zip Slip in ArchiveUtils.extract: when zt-zip rejects a "../" entry, the fallback extractor writes it outside the target folder ([GHSA-9fwm-vffj-p6j2](https://github.com/ATLauncher/ATLauncher/security/advisories/GHSA-9fwm-vffj-p6j2)) | High |
-| ARTEX | Always-allow denylist omits `sqlmap`, `sqlite3` and `nmap`: an allow rule for them lets arbitrary code run without the judge ([GHSA-859w-fc8p-96h2](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-859w-fc8p-96h2)) | High |
+| ARTEX | Always-allow denylist omits `sqlmap`, `sqlite3` and `nmap`: an allow rule for them lets arbitrary code run without the judge ([GHSA-859w-fc8p-96h2](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-859w-fc8p-96h2), [CVE-2026-151893](https://www.cve.org/CVERecord?id=CVE-2026-151893)) | High |
 | webdav | Authorization bypass: regex rules can be evaded by appending a trailing slash to a file path ([GHSA-j7rh-p853-v949](https://github.com/hacdias/webdav/security/advisories/GHSA-j7rh-p853-v949)) | High |
 
 </details>
