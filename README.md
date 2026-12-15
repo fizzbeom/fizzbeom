@@ -16,7 +16,7 @@ QA engineer & security researcher.
 | LXD | Restricted project users can read and write host block devices through a device node in an image's `templates/` directory ([GHSA-8gf7-9vvc-x36m](https://github.com/canonical/lxd/security/advisories/GHSA-8gf7-9vvc-x36m), [CVE-2026-136972](https://www.cve.org/CVERecord?id=CVE-2026-136972)) | Critical |
 | LXD | Restricted project users can read and write host devices through the file transfer API ([GHSA-xhf6-9xgm-cjrc](https://github.com/canonical/lxd/security/advisories/GHSA-xhf6-9xgm-cjrc), [CVE-2026-136978](https://www.cve.org/CVERecord?id=CVE-2026-136978)) | Critical |
 | LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p), [CVE-2026-136974](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
-| Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v)) | Critical |
+| Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v), [CVE-2026-150320](https://www.cve.org/CVERecord?id=CVE-2026-150320)) | Critical |
 | Livebook | Mermaid error message is inserted as HTML after sanitization, so opening a notebook runs its code without evaluation ([GHSA-gwvv-j7xr-w6f7](https://github.com/livebook-dev/livebook/security/advisories/GHSA-gwvv-j7xr-w6f7), [CVE-2026-144496](https://www.cve.org/CVERecord?id=CVE-2026-144496)) · co-reporter | Critical |
 
 </details>
@@ -27,7 +27,7 @@ QA engineer & security researcher.
 | Project | Issue | Severity |
 |---|---|---|
 | Jupytext | Jupytext contents manager takes trusted=true from a paired text file, so an untrusted notebook runs code when it is opened ([GHSA-fmxp-c3h7-rvr5](https://github.com/jupytext/jupytext/security/advisories/GHSA-fmxp-c3h7-rvr5)) | High |
-| Incus | Restricted project users can write into other projects' instances and delete host files through a symlink in a btrfs optimized backup ([GHSA-6g98-m9m8-cggj](https://github.com/lxc/incus/security/advisories/GHSA-6g98-m9m8-cggj)) | High |
+| Incus | Restricted project users can write into other projects' instances and delete host files through a symlink in a btrfs optimized backup ([GHSA-6g98-m9m8-cggj](https://github.com/lxc/incus/security/advisories/GHSA-6g98-m9m8-cggj), [CVE-2026-150322](https://www.cve.org/CVERecord?id=CVE-2026-150322)) | High |
 | Red-DiscordBot | Path Traversal in Audio cog's commands operating on local tracks that can also lead to Denial of Service (DoS) ([GHSA-4c56-8939-6w48](https://github.com/Cog-Creators/Red-DiscordBot/security/advisories/GHSA-4c56-8939-6w48)) | High |
 | Kroki | D2 diagrams bypass SECURE mode: `icon` reads arbitrary local files and internal URLs into the SVG response ([GHSA-w5wj-qr95-xm33](https://github.com/yuzutech/kroki/security/advisories/GHSA-w5wj-qr95-xm33)) · co-reporter | High |
 | Lightdash | OPENSSL_CONF / OPENSSL_MODULES pass the dbt environment-variable denylist and make dbt load a native library from the project repository ([GHSA-hcmm-wf8f-fx92](https://github.com/lightdash/lightdash/security/advisories/GHSA-hcmm-wf8f-fx92)) | High |
