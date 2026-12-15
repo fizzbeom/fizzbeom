@@ -9,7 +9,7 @@ QA engineer & security researcher.
 #### Security Advisories
 
 <details open>
-<summary><b>Critical</b> (4)</summary>
+<summary><b>Critical</b> (5)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -17,11 +17,12 @@ QA engineer & security researcher.
 | LXD | Restricted project users can read and write host devices through the file transfer API ([GHSA-xhf6-9xgm-cjrc](https://github.com/canonical/lxd/security/advisories/GHSA-xhf6-9xgm-cjrc), [CVE-2026-136978](https://www.cve.org/CVERecord?id=CVE-2026-136978)) | Critical |
 | LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p), [CVE-2026-136974](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
 | Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v)) | Critical |
+| Livebook | Mermaid error message is inserted as HTML after sanitization, so opening a notebook runs its code without evaluation ([GHSA-gwvv-j7xr-w6f7](https://github.com/livebook-dev/livebook/security/advisories/GHSA-gwvv-j7xr-w6f7), [CVE-2026-144496](https://www.cve.org/CVERecord?id=CVE-2026-144496)) · co-reporter | Critical |
 
 </details>
 
 <details>
-<summary><b>High</b> (13)</summary>
+<summary><b>High</b> (23)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -38,11 +39,21 @@ QA engineer & security researcher.
 | Portainer | Unversioned `/browse` alias falls through the Docker proxy with no authorization: any Standard User gets arbitrary root read and write on the Docker host via the agent's host-filesystem browser ([GHSA-26fw-3r96-m725](https://github.com/portainer/portainer/security/advisories/GHSA-26fw-3r96-m725)) · co-reporter | High |
 | TrinityCore | `LoginRESTService::HandlePostLogin` authentication bypass (SRP state not bound to the account) ([GHSA-3grr-v7qq-pccp](https://github.com/TrinityCore/TrinityCore/security/advisories/GHSA-3grr-v7qq-pccp)) | High |
 | TrinityCore | `WorldSocket::HandleEnterEncryptedModeAck` pre-auth denial of service ([GHSA-f8g5-5c36-69ww](https://github.com/TrinityCore/TrinityCore/security/advisories/GHSA-f8g5-5c36-69ww)) | High |
+| OctoPrint | RCE in OctoPrint via unsanitized input in quoted event handlers ([GHSA-mjp6-rj4p-85g7](https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-mjp6-rj4p-85g7)) · co-reporter | High |
+| Etherpad | Unauthenticated remote crash: one malformed socket.io "message" event stops the server ([GHSA-w857-c8pw-rxp9](https://github.com/ether/etherpad/security/advisories/GHSA-w857-c8pw-rxp9)) | High |
+| Xash3D FWGS | Server can make the client load a downloaded file as the renderer library (`set r_refdll` bypasses cl_filterstuffcmd; `*.so.bin` passes the download check) ([GHSA-w2xp-q2pj-vwq2](https://github.com/FWGS/xash3d-fwgs/security/advisories/GHSA-w2xp-q2pj-vwq2)) | High |
+| Flowsint | Cypher injection through node types and relationship labels ([GHSA-g3v4-v8v4-7qx2](https://github.com/flowsint/flowsint/security/advisories/GHSA-g3v4-v8v4-7qx2)) · co-reporter | High |
+| MCP servers | mcp-server-git: a repository's config-based hooks (Git 2.54+) run a program on git_status despite the hook hardening ([GHSA-j4hr-p3xr-v32q](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-j4hr-p3xr-v32q)) | High |
+| KoboldCpp | A .kcpps config file can run commands through `mcpfile`, although `onready` is blocked in config files ([GHSA-mrqx-68r5-45ww](https://github.com/LostRuins/koboldcpp/security/advisories/GHSA-mrqx-68r5-45ww)) | High |
+| Feathers | Incomplete fix for GHSA-6qm5-r3g8-qgqh: a `constructor` key in a sub-query skips the operator allow-list ([GHSA-9f3h-wwvq-jvg4](https://github.com/feathersjs/feathers/security/advisories/GHSA-9f3h-wwvq-jvg4)) | High |
+| ATLauncher | Zip Slip in ArchiveUtils.extract: when zt-zip rejects a "../" entry, the fallback extractor writes it outside the target folder ([GHSA-9fwm-vffj-p6j2](https://github.com/ATLauncher/ATLauncher/security/advisories/GHSA-9fwm-vffj-p6j2)) | High |
+| ARTEX | Always-allow denylist omits `sqlmap`, `sqlite3` and `nmap`: an allow rule for them lets arbitrary code run without the judge ([GHSA-859w-fc8p-96h2](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-859w-fc8p-96h2)) | High |
+| webdav | Authorization bypass: regex rules can be evaded by appending a trailing slash to a file path ([GHSA-j7rh-p853-v949](https://github.com/hacdias/webdav/security/advisories/GHSA-j7rh-p853-v949)) | High |
 
 </details>
 
 <details>
-<summary><b>Medium / Low</b> (10)</summary>
+<summary><b>Medium / Low</b> (14)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -56,6 +67,10 @@ QA engineer & security researcher.
 | rclone | rc: `--rc-no-auth` on loopback can be driven by any web page (CSRF, DNS rebinding) ([GHSA-2cg3-8p9w-22jx](https://github.com/rclone/rclone/security/advisories/GHSA-2cg3-8p9w-22jx)) · co-reporter | Medium |
 | excelize | MUNIT allocates an n×n matrix sized by an untrusted number argument: memory exhaustion and panic from a ~6 KB workbook ([GHSA-3gf9-fm9h-4f37](https://github.com/qax-os/excelize/security/advisories/GHSA-3gf9-fm9h-4f37)) | Medium |
 | MikroORM | Non-string `orderBy` direction can sort by columns the application did not allow ([GHSA-v583-45x2-v9wc](https://github.com/mikro-orm/mikro-orm/security/advisories/GHSA-v583-45x2-v9wc)) | Low |
+| Hanko | Login passcode is not bound to the e-mail it was sent to: rate-limit branch lets a passcode issued for the attacker's address log in as another user ([GHSA-2f5g-rqj3-vqm2](https://github.com/teamhanko/hanko/security/advisories/GHSA-2f5g-rqj3-vqm2)) | Medium |
+| FastMCP | Interactive `OAuth` client sends a pre-registered `client_secret` to the authorization server chosen by the MCP server (sibling of GHSA-vqqp-x5qm-5qp4) ([GHSA-cj55-7cfm-qvf5](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-cj55-7cfm-qvf5)) · co-reporter | Medium |
+| chzzk-discord-bot | API가 디스코드 토큰의 발급 앱을 확인하지 않아, 다른 앱에서 받은 토큰으로도 서버 알림을 조작할 수 있습니다 ([GHSA-7m62-pxr7-jpq8](https://github.com/junah201/chzzk-discord-bot/security/advisories/GHSA-7m62-pxr7-jpq8)) | Medium |
+| chzzk-discord-bot | 알림 등록 API의 channel_id 형식 미검증 (다른 서버 회원 여부 판별, 구독 검사를 건너뛴 웹훅 전송 요청) ([GHSA-rmhf-9c4w-f9gf](https://github.com/junah201/chzzk-discord-bot/security/advisories/GHSA-rmhf-9c4w-f9gf)) | Medium |
 
 </details>
 
