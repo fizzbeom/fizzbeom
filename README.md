@@ -8,6 +8,10 @@ QA engineer & security researcher.
 
 #### Security Advisories
 
+<a href="https://cve.webcracy.ch/researcher/fizzbeom"><img src="https://cve.webcracy.ch/flair/researcher/fizzbeom.png" width="320" height="92" alt="fizzbeom on CVE Census: 6 CVE credits"></a>
+
+<sub>The card counts only CVE records whose credits name me. The tables below list every published advisory, including co-reported ones.</sub>
+
 <details open>
 <summary><b>Critical</b> (5)</summary>
 
