@@ -27,7 +27,7 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>High</b> (25)</summary>
+<summary><b>High</b> (26)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -56,6 +56,7 @@ QA engineer & security researcher.
 | webdav | Authorization bypass: regex rules can be evaded by appending a trailing slash to a file path ([GHSA-j7rh-p853-v949](https://github.com/hacdias/webdav/security/advisories/GHSA-j7rh-p853-v949)) | High |
 | SumatraPDF | Untrusted search path in DVI engine: opening a document runs `dvipdfmx.exe` from the document's folder ([GHSA-3w4j-f76f-p29f](https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-3w4j-f76f-p29f)) | High |
 | Floci | CodeBuild artifact `base-directory` path traversal in `StartBuild` `buildspecOverride` publishes arbitrary host files as S3 artifacts ([GHSA-4hjc-ww34-35c4](https://github.com/floci-io/floci/security/advisories/GHSA-4hjc-ww34-35c4)) | High |
+| Appium | JVM option injection in appium-adb: keystore settings reach `keytool` as `-J` options and run code ([GHSA-m9hf-9p6g-p5f3](https://github.com/appium/appium/security/advisories/GHSA-m9hf-9p6g-p5f3)) | High |
 
 </details>
 
