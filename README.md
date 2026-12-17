@@ -13,7 +13,7 @@ QA engineer & security researcher.
 <sub>The card counts only CVE records whose credits name me. The tables below list every published advisory, including co-reported ones.</sub>
 
 <details open>
-<summary><b>Critical</b> (5)</summary>
+<summary><b>Critical</b> (6)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -22,11 +22,12 @@ QA engineer & security researcher.
 | LXD | Restricted project bypass: LXC config injection through `environment.*` key names leads to host root command execution ([GHSA-h48h-p7xx-x84p](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p), [CVE-2026-136974](https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p)) | Critical |
 | Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v), [CVE-2026-150320](https://www.cve.org/CVERecord?id=CVE-2026-150320)) | Critical |
 | Livebook | Mermaid error message is inserted as HTML after sanitization, so opening a notebook runs its code without evaluation ([GHSA-gwvv-j7xr-w6f7](https://github.com/livebook-dev/livebook/security/advisories/GHSA-gwvv-j7xr-w6f7), [CVE-2026-144496](https://www.cve.org/CVERecord?id=CVE-2026-144496)) · co-reporter | Critical |
+| OpenChamber | A web page can run shell commands on a passwordless OpenChamber server, through cross-site form posts or DNS rebinding ([GHSA-546q-3fq7-2429](https://github.com/openchamber/openchamber/security/advisories/GHSA-546q-3fq7-2429)) · co-reporter | Critical |
 
 </details>
 
 <details>
-<summary><b>High</b> (23)</summary>
+<summary><b>High</b> (25)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -53,6 +54,8 @@ QA engineer & security researcher.
 | ATLauncher | Zip Slip in ArchiveUtils.extract: when zt-zip rejects a "../" entry, the fallback extractor writes it outside the target folder ([GHSA-9fwm-vffj-p6j2](https://github.com/ATLauncher/ATLauncher/security/advisories/GHSA-9fwm-vffj-p6j2)) | High |
 | ARTEX | Always-allow denylist omits `sqlmap`, `sqlite3` and `nmap`: an allow rule for them lets arbitrary code run without the judge ([GHSA-859w-fc8p-96h2](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-859w-fc8p-96h2), [CVE-2026-151893](https://www.cve.org/CVERecord?id=CVE-2026-151893)) | High |
 | webdav | Authorization bypass: regex rules can be evaded by appending a trailing slash to a file path ([GHSA-j7rh-p853-v949](https://github.com/hacdias/webdav/security/advisories/GHSA-j7rh-p853-v949)) | High |
+| SumatraPDF | Untrusted search path in DVI engine: opening a document runs `dvipdfmx.exe` from the document's folder ([GHSA-3w4j-f76f-p29f](https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-3w4j-f76f-p29f)) | High |
+| Floci | CodeBuild artifact `base-directory` path traversal in `StartBuild` `buildspecOverride` publishes arbitrary host files as S3 artifacts ([GHSA-4hjc-ww34-35c4](https://github.com/floci-io/floci/security/advisories/GHSA-4hjc-ww34-35c4)) | High |
 
 </details>
 
