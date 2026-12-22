@@ -27,7 +27,7 @@ QA engineer & security researcher.
 </details>
 
 <details>
-<summary><b>High</b> (26)</summary>
+<summary><b>High</b> (29)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -55,13 +55,16 @@ QA engineer & security researcher.
 | ARTEX | Always-allow denylist omits `sqlmap`, `sqlite3` and `nmap`: an allow rule for them lets arbitrary code run without the judge ([GHSA-859w-fc8p-96h2](https://github.com/BaaRai/ARTEX/security/advisories/GHSA-859w-fc8p-96h2), [CVE-2026-151893](https://www.cve.org/CVERecord?id=CVE-2026-151893)) | High |
 | webdav | Authorization bypass: regex rules can be evaded by appending a trailing slash to a file path ([GHSA-j7rh-p853-v949](https://github.com/hacdias/webdav/security/advisories/GHSA-j7rh-p853-v949)) | High |
 | SumatraPDF | Untrusted search path in DVI engine: opening a document runs `dvipdfmx.exe` from the document's folder ([GHSA-3w4j-f76f-p29f](https://github.com/sumatrapdfreader/sumatrapdf/security/advisories/GHSA-3w4j-f76f-p29f)) | High |
-| Floci | CodeBuild artifact `base-directory` path traversal in `StartBuild` `buildspecOverride` publishes arbitrary host files as S3 artifacts ([GHSA-4hjc-ww34-35c4](https://github.com/floci-io/floci/security/advisories/GHSA-4hjc-ww34-35c4)) | High |
+| Floci | CodeBuild artifact `base-directory` path traversal in `StartBuild` `buildspecOverride` publishes arbitrary host files as S3 artifacts ([GHSA-4hjc-ww34-35c4](https://github.com/floci-io/floci/security/advisories/GHSA-4hjc-ww34-35c4)) · co-finder | High |
 | Appium | JVM option injection in appium-adb: keystore settings reach `keytool` as `-J` options and run code ([GHSA-m9hf-9p6g-p5f3](https://github.com/appium/appium/security/advisories/GHSA-m9hf-9p6g-p5f3)) | High |
+| Pi-hole | `pihole -up` runs git as root in a path from pihole.toml: the `pihole` user can run a command as root ([GHSA-w7rx-qw93-3qff](https://github.com/pi-hole/pi-hole/security/advisories/GHSA-w7rx-qw93-3qff)) | High |
+| Floci | ECS `linuxParameters.capabilities.add` is passed to Docker without the operator opt-in: a task can read and write the Docker host's files ([GHSA-cmfq-vr7g-28v7](https://github.com/floci-io/floci/security/advisories/GHSA-cmfq-vr7g-28v7)) | High |
+| OpenBao | Canonicalization of path, parameters leads to controls bypasses ([GHSA-6746-jjxj-w8mv](https://github.com/openbao/openbao/security/advisories/GHSA-6746-jjxj-w8mv)) · co-reporter | High |
 
 </details>
 
 <details>
-<summary><b>Medium / Low</b> (14)</summary>
+<summary><b>Medium / Low</b> (15)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -79,6 +82,7 @@ QA engineer & security researcher.
 | FastMCP | Interactive `OAuth` client sends a pre-registered `client_secret` to the authorization server chosen by the MCP server (sibling of GHSA-vqqp-x5qm-5qp4) ([GHSA-cj55-7cfm-qvf5](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-cj55-7cfm-qvf5)) · co-reporter | Medium |
 | chzzk-discord-bot | API가 디스코드 토큰의 발급 앱을 확인하지 않아, 다른 앱에서 받은 토큰으로도 서버 알림을 조작할 수 있습니다 ([GHSA-7m62-pxr7-jpq8](https://github.com/junah201/chzzk-discord-bot/security/advisories/GHSA-7m62-pxr7-jpq8)) | Medium |
 | chzzk-discord-bot | 알림 등록 API의 channel_id 형식 미검증 (다른 서버 회원 여부 판별, 구독 검사를 건너뛴 웹훅 전송 요청) ([GHSA-rmhf-9c4w-f9gf](https://github.com/junah201/chzzk-discord-bot/security/advisories/GHSA-rmhf-9c4w-f9gf)) | Medium |
+| SillyTavern | Some address forms pass the private request filter ([GHSA-wvhm-pmpp-g8j8](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-wvhm-pmpp-g8j8)) · co-reporter | Medium |
 
 </details>
 
