@@ -8,12 +8,12 @@ QA engineer & security researcher.
 
 #### Security Advisories
 
-<a href="https://cve.webcracy.ch/researcher/fizzbeom"><img src="https://cve.webcracy.ch/flair/researcher/fizzbeom.png" width="320" height="92" alt="fizzbeom on CVE Census: 6 CVE credits"></a>
+<a href="https://cve.webcracy.ch/researcher/fizzbeom"><img src="https://cve.webcracy.ch/flair/researcher/fizzbeom.png" width="320" height="92" alt="fizzbeom on CVE Census: 9 CVE credits"></a>
 
 <sub>The card counts only CVE records whose credits name me. The tables below list every published advisory, including co-reported ones.</sub>
 
 <details open>
-<summary><b>Critical</b> (6)</summary>
+<summary><b>Critical</b> (7)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -23,11 +23,12 @@ QA engineer & security researcher.
 | Incus | Restricted project users can read and write host devices through the file transfer API ([GHSA-xw8w-vwh3-9w5v](https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v), [CVE-2026-150320](https://www.cve.org/CVERecord?id=CVE-2026-150320)) | Critical |
 | Livebook | Mermaid error message is inserted as HTML after sanitization, so opening a notebook runs its code without evaluation ([GHSA-gwvv-j7xr-w6f7](https://github.com/livebook-dev/livebook/security/advisories/GHSA-gwvv-j7xr-w6f7), [CVE-2026-144496](https://www.cve.org/CVERecord?id=CVE-2026-144496)) · co-reporter | Critical |
 | OpenChamber | A web page can run shell commands on a passwordless OpenChamber server, through cross-site form posts or DNS rebinding ([GHSA-546q-3fq7-2429](https://github.com/openchamber/openchamber/security/advisories/GHSA-546q-3fq7-2429)) · co-reporter | Critical |
+| Kargo | Argument injection in the Git promotion steps: values such as a branch name that starts with a dash are read by git as options ([GHSA-hwg4-4w44-qvx5](https://github.com/akuity/kargo/security/advisories/GHSA-hwg4-4w44-qvx5)) | Critical |
 
 </details>
 
 <details>
-<summary><b>High</b> (29)</summary>
+<summary><b>High</b> (44)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -60,11 +61,26 @@ QA engineer & security researcher.
 | Pi-hole | `pihole -up` runs git as root in a path from pihole.toml: the `pihole` user can run a command as root ([GHSA-w7rx-qw93-3qff](https://github.com/pi-hole/pi-hole/security/advisories/GHSA-w7rx-qw93-3qff)) | High |
 | Floci | ECS `linuxParameters.capabilities.add` is passed to Docker without the operator opt-in: a task can read and write the Docker host's files ([GHSA-cmfq-vr7g-28v7](https://github.com/floci-io/floci/security/advisories/GHSA-cmfq-vr7g-28v7)) | High |
 | OpenBao | Canonicalization of path, parameters leads to controls bypasses ([GHSA-6746-jjxj-w8mv](https://github.com/openbao/openbao/security/advisories/GHSA-6746-jjxj-w8mv)) · co-reporter | High |
+| Pluto.jl | Any website can run code on the computer of a Pluto user: `/sample/` skips the secret and accepts `..` ([GHSA-p226-m7xj-f8p7](https://github.com/JuliaPluto/Pluto.jl/security/advisories/GHSA-p226-m7xj-f8p7)) | High |
+| aedes | One MQTT 5 CONNECT with a repeated Session Expiry Interval property crashes the broker process ([GHSA-mq65-c8w6-xmq8](https://github.com/moscajs/aedes/security/advisories/GHSA-mq65-c8w6-xmq8)) | High |
+| openNAMU | Stored XSS in the namumark renderer through internal marker bytes in page text ([GHSA-p7mf-5v5p-q7x6](https://github.com/openNAMU/openNAMU/security/advisories/GHSA-p7mf-5v5p-q7x6)) | High |
+| Koodo Reader | Footnote text from an EPUB is parsed with innerHTML in the reader window, reaching the electronAPI file bridge ([GHSA-p322-c297-96m6](https://github.com/koodo-reader/koodo-reader/security/advisories/GHSA-p322-c297-96m6)) | High |
+| Project N.O.M.A.D. | Missing cross-site request protection and incomplete path/URL validation in the Command Center API ([GHSA-5q9p-96xw-pcv8](https://github.com/Crosstalk-Solutions/project-nomad/security/advisories/GHSA-5q9p-96xw-pcv8)) · credited as "Other" | High |
+| Puma | Chunked request bodies with very small chunks allow one client to stall other connections ([GHSA-g9rf-rjhq-wqqj](https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj)) · co-reporter | High |
+| Cronicle | Unauthenticated `authenticate` socket event without params crashes the Cronicle daemon ([GHSA-vp7v-9cwp-78ff](https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-vp7v-9cwp-78ff)) | High |
+| Loomio | Stored XSS in Markdown comments lets a new member become site administrator ([GHSA-23qx-fm5r-fc36](https://github.com/loomio/loomio/security/advisories/GHSA-23qx-fm5r-fc36)) | High |
+| TeamPass | Stored XSS in the users list through the address saved at sign-in ([GHSA-jgjc-6wf6-9g9x](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-jgjc-6wf6-9g9x)) | High |
+| Vale | `vale sync` can install files from a repository into its `.git` directory, so the next git command runs code ([GHSA-2rjx-pr55-38x5](https://github.com/vale-cli/vale/security/advisories/GHSA-2rjx-pr55-38x5)) | High |
+| Kener | A user who could edit monitors could read and change Kener's own SQLite database through an SQL monitor ([GHSA-qwm2-wc6c-66hp](https://github.com/rajnandan1/kener/security/advisories/GHSA-qwm2-wc6c-66hp)) | High |
+| Flet | Server-callback login is not tied to the browser that started it: one link signs a victim's account in to the attacker's session ([GHSA-5j96-pqw6-w79p](https://github.com/flet-dev/flet/security/advisories/GHSA-5j96-pqw6-w79p)) | High |
+| STF | Stored XSS: uploaded files run as pages of STF and can take over a signed-in user's account ([GHSA-96w8-mrpq-2682](https://github.com/DeviceFarmer/stf/security/advisories/GHSA-96w8-mrpq-2682)) | High |
+| code-graph-rag | A repository's .env file can run commands or send data elsewhere when cgr runs inside that repository ([GHSA-xr9q-cg2h-jj26](https://github.com/vitali87/code-graph-rag/security/advisories/GHSA-xr9q-cg2h-jj26)) · co-reporter | High |
+| ServerBox | An MCP token with only the fs_read scope reads the Monitor's own memory through `/proc/self/mem`, forges an owner token and runs commands ([GHSA-3fj3-q29p-p26w](https://github.com/lollipopkit/ServerBox/security/advisories/GHSA-3fj3-q29p-p26w)) | High |
 
 </details>
 
 <details>
-<summary><b>Medium / Low</b> (15)</summary>
+<summary><b>Medium / Low</b> (16)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -83,6 +99,7 @@ QA engineer & security researcher.
 | chzzk-discord-bot | API가 디스코드 토큰의 발급 앱을 확인하지 않아, 다른 앱에서 받은 토큰으로도 서버 알림을 조작할 수 있습니다 ([GHSA-7m62-pxr7-jpq8](https://github.com/junah201/chzzk-discord-bot/security/advisories/GHSA-7m62-pxr7-jpq8)) | Medium |
 | chzzk-discord-bot | 알림 등록 API의 channel_id 형식 미검증 (다른 서버 회원 여부 판별, 구독 검사를 건너뛴 웹훅 전송 요청) ([GHSA-rmhf-9c4w-f9gf](https://github.com/junah201/chzzk-discord-bot/security/advisories/GHSA-rmhf-9c4w-f9gf)) | Medium |
 | SillyTavern | Some address forms pass the private request filter ([GHSA-wvhm-pmpp-g8j8](https://github.com/SillyTavern/SillyTavern/security/advisories/GHSA-wvhm-pmpp-g8j8)) · co-reporter | Medium |
+| Janus | Heap buffer overflow in `janus_ice_rtp_extension_update()`: a 16-bit length wraps for large packets, reachable through the Streaming plugin when `admin_key` is unset ([GHSA-3m8r-85fx-7q9p](https://github.com/meetecho/janus-gateway/security/advisories/GHSA-3m8r-85fx-7q9p)) | Medium |
 
 </details>
 
