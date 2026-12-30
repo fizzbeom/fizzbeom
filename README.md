@@ -1,6 +1,5 @@
-# fizzbeom
+# Security researcher & QA engineer
 
-**QA engineer and security researcher.**
 I find where authorization, tenant isolation and input handling break in open source software, prove it with a reproduction, and report it privately so that it can be fixed first.
 
 **72** published advisories · **11** Critical · **45** High · **10** CVE IDs · **80+** merged pull requests
