@@ -13,7 +13,7 @@ QA engineer & security researcher.
 <sub>The card counts only CVE records whose credits name me. The tables below list every published advisory, including co-reported ones.</sub>
 
 <details open>
-<summary><b>Critical</b> (7)</summary>
+<summary><b>Critical</b> (11)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -24,11 +24,15 @@ QA engineer & security researcher.
 | Livebook | Mermaid error message is inserted as HTML after sanitization, so opening a notebook runs its code without evaluation ([GHSA-gwvv-j7xr-w6f7](https://github.com/livebook-dev/livebook/security/advisories/GHSA-gwvv-j7xr-w6f7), [CVE-2026-144496](https://www.cve.org/CVERecord?id=CVE-2026-144496)) · co-reporter | Critical |
 | OpenChamber | A web page can run shell commands on a passwordless OpenChamber server, through cross-site form posts or DNS rebinding ([GHSA-546q-3fq7-2429](https://github.com/openchamber/openchamber/security/advisories/GHSA-546q-3fq7-2429)) · co-reporter | Critical |
 | Kargo | Argument injection in the Git promotion steps: values such as a branch name that starts with a dash are read by git as options ([GHSA-hwg4-4w44-qvx5](https://github.com/akuity/kargo/security/advisories/GHSA-hwg4-4w44-qvx5)) | Critical |
+| Quartz.NET | Dashboard inside your own Blazor app: the authorization policy did not cover pages opened by the app's router ([GHSA-7pc6-qwwg-9qw8](https://github.com/quartznet/quartznet/security/advisories/GHSA-7pc6-qwwg-9qw8)) | Critical |
+| Ever Gauzy | Cross-tenant account takeover: accepting your own invitation confirms another person's email address ([GHSA-q6p6-qfq5-3r6c](https://github.com/ever-co/gauzy/security/advisories/GHSA-q6p6-qfq5-3r6c)) · co-reporter | Critical |
+| e107 | A member's news submission could run script in the browser of the administrator who opened it ([GHSA-47gg-jxm6-fj4j](https://github.com/e107inc/e107/security/advisories/GHSA-47gg-jxm6-fj4j)) | Critical |
+| e107 | Two member accounts could run script in the browser of anyone who opened the Who's Online page ([GHSA-wgxf-g65c-9884](https://github.com/e107inc/e107/security/advisories/GHSA-wgxf-g65c-9884)) | Critical |
 
 </details>
 
 <details>
-<summary><b>High</b> (44)</summary>
+<summary><b>High</b> (45)</summary>
 
 | Project | Issue | Severity |
 |---|---|---|
@@ -76,6 +80,7 @@ QA engineer & security researcher.
 | STF | Stored XSS: uploaded files run as pages of STF and can take over a signed-in user's account ([GHSA-96w8-mrpq-2682](https://github.com/DeviceFarmer/stf/security/advisories/GHSA-96w8-mrpq-2682)) | High |
 | code-graph-rag | A repository's .env file can run commands or send data elsewhere when cgr runs inside that repository ([GHSA-xr9q-cg2h-jj26](https://github.com/vitali87/code-graph-rag/security/advisories/GHSA-xr9q-cg2h-jj26)) · co-reporter | High |
 | ServerBox | An MCP token with only the fs_read scope reads the Monitor's own memory through `/proc/self/mem`, forges an owner token and runs commands ([GHSA-3fj3-q29p-p26w](https://github.com/lollipopkit/ServerBox/security/advisories/GHSA-3fj3-q29p-p26w)) | High |
+| TastyIgniter | Customer email address runs as script on the API tokens page in the admin panel: a customer can create a super user ([GHSA-6xqx-39fp-2jj3](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-6xqx-39fp-2jj3)) | High |
 
 </details>
 
