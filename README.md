@@ -1,19 +1,20 @@
 # fizzbeom
 
 **QA engineer and security researcher.**
-I test the edge cases that feature tests miss, reproduce what breaks, and report it privately until a fix is out.
+I find where authorization, tenant isolation and input handling break in open source software, prove it with a reproduction, and report it privately so that it can be fixed first.
 
 **72** published advisories · **11** Critical · **45** High · **10** CVE IDs · **80+** merged pull requests
 
 ## Selected findings
 
 <table>
-<tr><th align="left">Project</th><th align="left">Issue</th><th align="left">Advisory</th></tr>
-<tr><td nowrap><b>Quartz.NET</b></td><td>Embedded Blazor dashboard opens without its authorization policy</td><td nowrap><a href="https://github.com/quartznet/quartznet/security/advisories/GHSA-7pc6-qwwg-9qw8">GHSA-7pc6-qwwg-9qw8</a></td></tr>
-<tr><td nowrap><b>LXD</b></td><td>LXC config injection through <code>environment.*</code> keys runs commands as host root</td><td nowrap><a href="https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p">GHSA-h48h-p7xx-x84p</a><br><a href="https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p">CVE-2026-136974</a></td></tr>
-<tr><td nowrap><b>Incus</b></td><td>File transfer API lets restricted users read and write host devices</td><td nowrap><a href="https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v">GHSA-xw8w-vwh3-9w5v</a><br><a href="https://www.cve.org/CVERecord?id=CVE-2026-150320">CVE-2026-150320</a></td></tr>
-<tr><td nowrap><b>Kargo</b></td><td>Git argument injection in the promotion steps</td><td nowrap><a href="https://github.com/akuity/kargo/security/advisories/GHSA-hwg4-4w44-qvx5">GHSA-hwg4-4w44-qvx5</a></td></tr>
-<tr><td nowrap><b>Appium</b></td><td>Keystore settings reach <code>keytool</code> as JVM options and run code</td><td nowrap><a href="https://github.com/appium/appium/security/advisories/GHSA-m9hf-9p6g-p5f3">GHSA-m9hf-9p6g-p5f3</a></td></tr>
+<tr><th align="left">Project</th><th align="left">Impact</th><th align="left">CVSS</th><th align="left">Advisory</th></tr>
+<tr><td nowrap><b>LXD</b></td><td>LXC config injection through <code>environment.*</code> keys runs commands as host root</td><td nowrap>9.9</td><td nowrap><a href="https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p">GHSA-h48h-p7xx-x84p</a><br><a href="https://github.com/canonical/lxd/security/advisories/GHSA-h48h-p7xx-x84p">CVE-2026-136974</a></td></tr>
+<tr><td nowrap><b>Incus</b></td><td>File transfer API lets restricted users read and write host devices</td><td nowrap>9.9</td><td nowrap><a href="https://github.com/lxc/incus/security/advisories/GHSA-xw8w-vwh3-9w5v">GHSA-xw8w-vwh3-9w5v</a><br><a href="https://www.cve.org/CVERecord?id=CVE-2026-150320">CVE-2026-150320</a></td></tr>
+<tr><td nowrap><b>Quartz.NET</b></td><td>Embedded Blazor dashboard opens without its authorization policy</td><td nowrap>9.8</td><td nowrap><a href="https://github.com/quartznet/quartznet/security/advisories/GHSA-7pc6-qwwg-9qw8">GHSA-7pc6-qwwg-9qw8</a></td></tr>
+<tr><td nowrap><b>Ever Gauzy</b></td><td>Cross-tenant account takeover through a self-accepted invitation · <i>co-reporter</i></td><td nowrap>9.6</td><td nowrap><a href="https://github.com/ever-co/gauzy/security/advisories/GHSA-q6p6-qfq5-3r6c">GHSA-q6p6-qfq5-3r6c</a></td></tr>
+<tr><td nowrap><b>Kargo</b></td><td>Git argument injection in the promotion steps</td><td nowrap>9.4</td><td nowrap><a href="https://github.com/akuity/kargo/security/advisories/GHSA-hwg4-4w44-qvx5">GHSA-hwg4-4w44-qvx5</a></td></tr>
+<tr><td nowrap><b>Appium</b></td><td>Keystore settings reach <code>keytool</code> as JVM options and run code</td><td nowrap>8.5</td><td nowrap><a href="https://github.com/appium/appium/security/advisories/GHSA-m9hf-9p6g-p5f3">GHSA-m9hf-9p6g-p5f3</a></td></tr>
 </table>
 
 ## Open source
