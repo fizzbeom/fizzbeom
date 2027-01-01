@@ -2,7 +2,7 @@
 
 I find where authorization, tenant isolation and input handling break in open source software, prove it with a reproduction, and report it privately so that it can be fixed first.
 
-**72** published advisories · **11** Critical · **45** High · **10** CVE IDs · **80+** merged pull requests
+**76** published advisories · **12** Critical · **48** High · **10** CVE IDs · **80+** merged pull requests
 
 ## Selected findings
 
@@ -28,10 +28,11 @@ I find where authorization, tenant isolation and input handling break in open so
 ## All advisories
 
 <details>
-<summary><b>Critical</b> (11)</summary>
+<summary><b>Critical</b> (12)</summary>
 
 <table>
 <tr><th align="left">Project</th><th align="left">Issue</th><th align="left">Advisory</th></tr>
+<tr><td nowrap>SD.Next</td><td>Unauthenticated API upload into <code>venv</code> and a restart run code on the server</td><td nowrap><a href="https://github.com/vladmandic/sdnext/security/advisories/GHSA-ff7f-97wp-w6c5">GHSA-ff7f-97wp-w6c5</a></td></tr>
 <tr><td nowrap>e107</td><td>Stored XSS on the Who's Online page, using two member accounts</td><td nowrap><a href="https://github.com/e107inc/e107/security/advisories/GHSA-wgxf-g65c-9884">GHSA-wgxf-g65c-9884</a></td></tr>
 <tr><td nowrap>e107</td><td>Submitted news runs script in the approving administrator's browser</td><td nowrap><a href="https://github.com/e107inc/e107/security/advisories/GHSA-47gg-jxm6-fj4j">GHSA-47gg-jxm6-fj4j</a></td></tr>
 <tr><td nowrap>Ever Gauzy</td><td>Cross-tenant account takeover through a self-accepted invitation · <i>co-reporter</i></td><td nowrap><a href="https://github.com/ever-co/gauzy/security/advisories/GHSA-q6p6-qfq5-3r6c">GHSA-q6p6-qfq5-3r6c</a></td></tr>
@@ -48,10 +49,13 @@ I find where authorization, tenant isolation and input handling break in open so
 </details>
 
 <details>
-<summary><b>High</b> (45)</summary>
+<summary><b>High</b> (48)</summary>
 
 <table>
 <tr><th align="left">Project</th><th align="left">Issue</th><th align="left">Advisory</th></tr>
+<tr><td nowrap>OpenDJ</td><td>Large integer values exhaust the CPU, no login needed</td><td nowrap><a href="https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-8gjm-vcwh-9h29">GHSA-8gjm-vcwh-9h29</a></td></tr>
+<tr><td nowrap>tuios</td><td>Git 2.54+ config hooks still run in daemon checkpoints (incomplete fix)</td><td nowrap><a href="https://github.com/Gaurav-Gosain/tuios/security/advisories/GHSA-72cc-g37w-ch7x">GHSA-72cc-g37w-ch7x</a></td></tr>
+<tr><td nowrap>Grav</td><td>Form plugin shows access-restricted pages to anonymous visitors</td><td nowrap><a href="https://github.com/getgrav/grav/security/advisories/GHSA-pqxr-v24f-5jcx">GHSA-pqxr-v24f-5jcx</a></td></tr>
 <tr><td nowrap>TastyIgniter</td><td>Customer email address runs script on the admin's API tokens page</td><td nowrap><a href="https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-6xqx-39fp-2jj3">GHSA-6xqx-39fp-2jj3</a></td></tr>
 <tr><td nowrap>ServerBox</td><td>Read-only MCP token leads to an owner token and command execution</td><td nowrap><a href="https://github.com/lollipopkit/ServerBox/security/advisories/GHSA-3fj3-q29p-p26w">GHSA-3fj3-q29p-p26w</a></td></tr>
 <tr><td nowrap>code-graph-rag</td><td>A repository's <code>.env</code> file can run commands or send data out · <i>co-reporter</i></td><td nowrap><a href="https://github.com/vitali87/code-graph-rag/security/advisories/GHSA-xr9q-cg2h-jj26">GHSA-xr9q-cg2h-jj26</a></td></tr>
