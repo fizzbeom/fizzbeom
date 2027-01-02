@@ -2,7 +2,7 @@
 
 I find where authorization, tenant isolation and input handling break in open source software, prove it with a reproduction, and report it privately so that it can be fixed first.
 
-**76** published advisories · **12** Critical · **48** High · **10** CVE IDs · **80+** merged pull requests
+**79** published advisories · **12** Critical · **51** High · **10** CVE IDs · **80+** merged pull requests
 
 ## Selected findings
 
@@ -49,10 +49,13 @@ I find where authorization, tenant isolation and input handling break in open so
 </details>
 
 <details>
-<summary><b>High</b> (48)</summary>
+<summary><b>High</b> (51)</summary>
 
 <table>
 <tr><th align="left">Project</th><th align="left">Issue</th><th align="left">Advisory</th></tr>
+<tr><td nowrap>xyOps</td><td>Reflected XSS through query parameter names, no login needed</td><td nowrap><a href="https://github.com/pixlcore/xyops/security/advisories/GHSA-6cqw-qrwm-8pvh">GHSA-6cqw-qrwm-8pvh</a></td></tr>
+<tr><td nowrap>SDKMAN!</td><td>Path traversal in <code>.sdkmanrc</code> versions runs code from an untrusted project · <i>co-reporter</i></td><td nowrap><a href="https://github.com/sdkman/sdkman-cli/security/advisories/GHSA-q78g-4225-w34f">GHSA-q78g-4225-w34f</a></td></tr>
+<tr><td nowrap>xyOps</td><td>One WebSocket message crashes the conductor, no login needed</td><td nowrap><a href="https://github.com/pixlcore/xyops/security/advisories/GHSA-gq2c-wc8q-jqrc">GHSA-gq2c-wc8q-jqrc</a></td></tr>
 <tr><td nowrap>OpenDJ</td><td>Large integer values exhaust the CPU, no login needed</td><td nowrap><a href="https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-8gjm-vcwh-9h29">GHSA-8gjm-vcwh-9h29</a></td></tr>
 <tr><td nowrap>tuios</td><td>Git 2.54+ config hooks still run in daemon checkpoints (incomplete fix)</td><td nowrap><a href="https://github.com/Gaurav-Gosain/tuios/security/advisories/GHSA-72cc-g37w-ch7x">GHSA-72cc-g37w-ch7x</a></td></tr>
 <tr><td nowrap>Grav</td><td>Form plugin shows access-restricted pages to anonymous visitors</td><td nowrap><a href="https://github.com/getgrav/grav/security/advisories/GHSA-pqxr-v24f-5jcx">GHSA-pqxr-v24f-5jcx</a></td></tr>
